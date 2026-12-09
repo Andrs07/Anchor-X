@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 150" width="360" height="150">
+  <rect width="360" height="150" rx="14" fill="#0b1528"/>
+  <!-- Panel 1: Williamson -->
+  <rect x="8" y="8" width="110" height="134" rx="10" fill="#13223d" stroke="#1e3a8a" stroke-width="1"/>
+  <text x="63" y="24" fill="#38bdf8" font-family="sans-serif" font-size="9.5" font-weight="bold" text-anchor="middle">WILLIAMSON</text>
+  <circle cx="48" cy="112" r="4" fill="#ef4444"/>
+  <path d="M 48 128 L 48 90 Q 48 62 76 58 Q 92 55 82 38 Q 70 28 54 44 L 48 106" fill="none" stroke="#facc15" stroke-width="2.2" stroke-dasharray="4,2"/>
+  <text x="63" y="136" fill="#cbd5e1" font-family="sans-serif" font-size="7.5" text-anchor="middle">Baja visibilidad / Noche</text>
+
+  <!-- Panel 2: Anderson -->
+  <rect x="125" y="8" width="110" height="134" rx="10" fill="#13223d" stroke="#1e3a8a" stroke-width="1"/>
+  <text x="180" y="24" fill="#34d399" font-family="sans-serif" font-size="9.5" font-weight="bold" text-anchor="middle">ANDERSON</text>
+  <circle cx="162" cy="110" r="4" fill="#ef4444"/>
+  <path d="M 162 128 L 162 104 A 24 24 0 1 1 198 86 L 166 108" fill="none" stroke="#34d399" stroke-width="2.2" stroke-dasharray="4,2"/>
+  <text x="180" y="136" fill="#cbd5e1" font-family="sans-serif" font-size="7.5" text-anchor="middle">Acción inmediata (vista)</text>
+
+  <!-- Panel 3: Scharnow -->
+  <rect x="242" y="8" width="110" height="134" rx="10" fill="#13223d" stroke="#1e3a8a" stroke-width="1"/>
+  <text x="297" y="24" fill="#f97316" font-family="sans-serif" font-size="9.5" font-weight="bold" text-anchor="middle">SCHARNOW</text>
+  <circle cx="284" cy="116" r="4" fill="#ef4444"/>
+  <path d="M 284 128 L 284 82 Q 284 44 316 44 Q 332 44 320 68 Q 306 82 284 88 L 284 110" fill="none" stroke="#fb923c" stroke-width="2.2" stroke-dasharray="4,2"/>
+  <text x="297" y="136" fill="#cbd5e1" font-family="sans-serif" font-size="7.5" text-anchor="middle">Aviso tardío (estela)</text>
+</svg>
