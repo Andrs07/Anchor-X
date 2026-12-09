@@ -1,0 +1,54 @@
+name: Compilar Anchor APK
+
+on:
+  push:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  build-android-apk:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Descargar código del repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Configurar Java 17 (requerido por Gradle/Capacitor)
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+
+      - name: Instalar dependencias
+        run: npm install
+
+      - name: Compilar aplicación web
+        run: npx vite build
+
+      - name: Agregar plataforma Android, generar iconos y sincronizar Capacitor
+        run: |
+          if [ ! -d "android" ]; then
+            npx cap add android
+          fi
+          node scripts/apply-icons.mjs
+          npx cap sync android
+
+      - name: Compilar APK de Android
+        run: |
+          cd android
+          chmod +x gradlew
+          ./gradlew assembleDebug
+
+      - name: Renombrar APK
+        run: cp android/app/build/outputs/apk/debug/app-debug.apk Anchor.apk
+
+      - name: Subir Anchor.apk como artefacto descargable
+        uses: actions/upload-artifact@v4
+        with:
+          name: Anchor-APK
+          path: Anchor.apk
