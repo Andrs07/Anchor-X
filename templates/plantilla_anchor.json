@@ -1,0 +1,22 @@
+[
+  {
+    "id": "MARPOL-1",
+    "category": "MARPOL",
+    "text": {
+      "en": "Which MARPOL Annex regulates the prevention of pollution by garbage from ships?",
+      "es": "¿Qué Anexo de MARPOL regula la prevención de la contaminación por basuras de los buques?"
+    },
+    "options": [
+      { "en": "Annex I", "es": "Anexo I" },
+      { "en": "Annex III", "es": "Anexo III" },
+      { "en": "Annex V", "es": "Anexo V" },
+      { "en": "Annex VI", "es": "Anexo VI" }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "en": "MARPOL Annex V governs the prevention of pollution by garbage from ships.",
+      "es": "El Anexo V de MARPOL establece las reglas para prevenir la contaminación por basuras ocasionada por los buques."
+    },
+    "reference": "MARPOL Annex V"
+  }
+]

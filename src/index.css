@@ -1,0 +1,167 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body {
+    overscroll-behavior-y: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+.safe-top {
+  padding-top: max(2.25rem, calc(env(safe-area-inset-top) + 0.75rem));
+}
+.safe-bottom {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+@keyframes anchorPageEnter {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.page-transition {
+  animation: anchorPageEnter 140ms ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page-transition {
+    animation: none;
+  }
+}
+
+button:active {
+  transform: scale(0.985);
+}
+
+button, .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  vertical-align: middle;
+}
+
+
+
+
+/* ====== THEME 1: DARK (Pure Black + Gold Accents) ====== */
+html.theme-dark body {
+  background-color: #000000;
+  color: #fef9c3;
+}
+html.theme-dark h1,
+html.theme-dark h2,
+html.theme-dark h3,
+html.theme-dark .page-title {
+  color: #fbbf24 !important;
+}
+html.theme-dark .bg-slate-950,
+html.theme-dark .dark\:bg-slate-950 {
+  background-color: #000000 !important;
+}
+html.theme-dark .top-app-bar,
+html.theme-dark .bottom-nav-bar,
+html.theme-dark .side-drawer-panel {
+  background-color: #000000 !important;
+  border-color: #27272a !important;
+}
+html.theme-dark .bg-slate-900\/90,
+html.theme-dark .bg-slate-900\/95 {
+  background-color: #000000 !important;
+}
+html.theme-dark .border-slate-800 {
+  border-color: #27272a !important;
+}
+html.theme-dark .bg-slate-900,
+html.theme-dark .dark\:bg-slate-900,
+html.theme-dark .dark\:bg-slate-900\/90,
+html.theme-dark .dark\:bg-slate-900\/95 {
+  background-color: #0d0d0f !important;
+}
+html.theme-dark .dark\:bg-slate-800 {
+  background-color: #18181b !important;
+}
+html.theme-dark .dark\:border-slate-800,
+html.theme-dark .dark\:border-slate-700 {
+  border-color: #27272a !important;
+}
+
+/* ====== THEME 2: MARITIME (A07 Navy Blue Palette) ====== */
+html.theme-maritime body {
+  background: linear-gradient(155deg, #19386b 0%, #27558d 52%, #234c78 100%) fixed;
+  color: #f8fafc;
+}
+html.theme-maritime .dark\:bg-slate-950,
+html.theme-maritime .bg-slate-50 {
+  background: transparent !important;
+}
+html.theme-maritime .top-app-bar,
+html.theme-maritime .bottom-nav-bar,
+html.theme-maritime .side-drawer-panel,
+html.theme-maritime .bg-slate-900,
+html.theme-maritime .bg-slate-900\/90,
+html.theme-maritime .dark\:bg-slate-900,
+html.theme-maritime .dark\:bg-slate-900\/90,
+html.theme-maritime .dark\:bg-slate-900\/95,
+html.theme-maritime .bg-white,
+html.theme-maritime .bg-white\/90 {
+  background-color: rgba(15, 34, 68, 0.92) !important;
+  color: #f8fafc !important;
+}
+html.theme-maritime .dark\:bg-slate-800,
+html.theme-maritime .bg-slate-100 {
+  background-color: rgba(30, 66, 118, 0.78) !important;
+  color: #f1f5f9 !important;
+}
+html.theme-maritime .dark\:border-slate-800,
+html.theme-maritime .dark\:border-slate-700,
+html.theme-maritime .border-slate-200 {
+  border-color: rgba(125, 175, 232, 0.32) !important;
+}
+html.theme-maritime .text-slate-900,
+html.theme-maritime .dark\:text-white,
+html.theme-maritime .dark\:text-slate-100 {
+  color: #ffffff !important;
+}
+html.theme-maritime .text-slate-600,
+html.theme-maritime .text-slate-500,
+html.theme-maritime .dark\:text-slate-400 {
+  color: #cbd5e1 !important;
+}
+
+
+/* Menú lateral siempre alineado a la izquierda */
+.side-drawer-panel button {
+  justify-content: flex-start !important;
+  text-align: left !important;
+}
+
+/* Titulos en blanco para el diseno maritimo */
+html.theme-maritime h1,
+html.theme-maritime h2,
+html.theme-maritime h3,
+html.theme-maritime .page-title,
+html.theme-maritime .top-app-bar h1 {
+  color: #ffffff !important;
+}
+
+html.theme-dark .page-title,
+html.theme-dark .top-app-bar h1 {
+  color: #fbbf24 !important;
+}
+
+/* Resaltado dorado para pagina/icono activo en diseno oscuro */
+html.theme-dark .bottom-nav-bar .active-nav,
+html.theme-dark .bottom-nav-bar .active-nav svg,
+html.theme-dark .side-drawer-panel button.active-nav,
+html.theme-dark .side-drawer-panel button.active-nav svg {
+  color: #fbbf24 !important;
+}

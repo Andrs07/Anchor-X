@@ -1,0 +1,1598 @@
+[
+  {
+    "id": "g-abandon",
+    "en": "Abandon vessel",
+    "es": "Abandonar el buque",
+    "category": "SMCP",
+    "definition": {
+      "es": "Evacuar a la tripulación y a los pasajeros de un buque tras una situación de socorro cuando permanecer a bordo ya no es seguro.",
+      "en": "To evacuate crew and passengers from a vessel following a distress situation when staying on board is no longer safe."
+    },
+    "tip": {
+      "es": "La orden de abandono solo la da el Capitán; SOLAS no fija una señal acústica única distinta de la alarma general.",
+      "en": "Only the Master can give the abandon ship order; SOLAS only specifies the General Emergency Alarm."
+    },
+    "example": {
+      "es": "Solo tras la orden del Capitán se procedió a abandonar el buque hacia los botes salvavidas.",
+      "en": "Only after the Master's order did the crew prepare to abandon vessel to the lifeboats."
+    }
+  },
+  {
+    "id": "g-accommodation-ladder",
+    "en": "Accommodation ladder",
+    "es": "Escala real",
+    "category": "SMCP",
+    "definition": {
+      "es": "Escala fijada a una plataforma en el costado del buque, con peldaños planos y pasamanos, que permite embarcar o desembarcar desde el muelle o embarcaciones.",
+      "en": "Ladder attached to a platform at the vessel's side with flat steps and handrails enabling persons to embark or disembark from water or shore."
+    },
+    "example": {
+      "es": "En la guardia de puente aplicamos el concepto de 'Escala real' al evaluar la situación.",
+      "en": "On bridge watch we applied 'Accommodation ladder' when assessing the navigational situation."
+    }
+  },
+  {
+    "id": "g-adrift",
+    "en": "Adrift",
+    "es": "A la deriva",
+    "category": "SMCP",
+    "definition": {
+      "es": "Movimiento incontrolado de un buque u objeto en el mar bajo la influencia del viento, la marea o la corriente.",
+      "en": "Uncontrolled movement at sea under the influence of current, tide or wind."
+    },
+    "example": {
+      "es": "En la guardia de puente aplicamos el concepto de 'A la deriva' al evaluar la situación.",
+      "en": "On bridge watch we applied 'Adrift' when assessing the navigational situation."
+    }
+  },
+  {
+    "id": "g-air-draft",
+    "en": "Air draft",
+    "es": "Calado aéreo (Guinda)",
+    "category": "SMCP",
+    "definition": {
+      "es": "Altura vertical medida desde la línea de flotación hasta el punto más alto de la estructura o mástil del buque.",
+      "en": "The height from the waterline to the highest point of the vessel."
+    },
+    "tip": {
+      "es": "Dato crítico al pasar bajo puentes o líneas eléctricas aéreas.",
+      "en": "Critical measurement when passing under bridges or overhead cables."
+    },
+    "example": {
+      "es": "En la guardia de puente aplicamos el concepto de 'Calado aéreo (Guinda)' al evaluar la situación.",
+      "en": "On bridge watch we applied 'Air draft' when assessing the navigational situation."
+    }
+  },
+  {
+    "id": "g-assembly-station",
+    "en": "Assembly station (Muster station)",
+    "es": "Estación de reunión",
+    "category": "LSA",
+    "definition": {
+      "es": "Lugar designado en cubierta o interiores donde tripulación y pasajeros deben congregarse según el Cuadro de Obligaciones al sonar la alarma general.",
+      "en": "Place on deck or inside assigned to crew and passengers where they must meet according to the muster list when the alarm sounds."
+    },
+    "example": {
+      "es": "En la guardia de puente aplicamos el concepto de 'Estación de reunión' al evaluar la situación.",
+      "en": "On bridge watch we applied 'Assembly station (Muster station)' when assessing the navigational situation."
+    }
+  },
+  {
+    "id": "g-backing",
+    "en": "Backing (of wind)",
+    "es": "Rolar en sentido antihorario (viento)",
+    "category": "SMCP",
+    "definition": {
+      "es": "Cambio de dirección del viento en sentido contrario a las agujas del reloj (por ejemplo, de norte a oeste). Es lo opuesto a 'veering'.",
+      "en": "Shift of wind direction in an anticlockwise manner, e.g. from north to west (opposite of veering)."
+    },
+    "example": {
+      "es": "En la guardia de puente aplicamos el concepto de 'Rolar en sentido antihorario (viento)' al evaluar la situación.",
+      "en": "On bridge watch we applied 'Backing (of wind)' when assessing the navigational situation."
+    }
+  },
+  {
+    "id": "g-veering",
+    "en": "Veering (of wind)",
+    "es": "Rolar en sentido horario (viento)",
+    "category": "SMCP",
+    "definition": {
+      "es": "Cambio de dirección del viento en el sentido de las agujas del reloj (por ejemplo, de norte a este). Opuesto a 'backing'.",
+      "en": "Clockwise change in the direction of the wind (opposite of backing)."
+    },
+    "example": {
+      "es": "En la guardia de puente aplicamos el concepto de 'Rolar en sentido horario (viento)' al evaluar la situación.",
+      "en": "On bridge watch we applied 'Veering (of wind)' when assessing the navigational situation."
+    }
+  },
+  {
+    "id": "g-berth",
+    "en": "Berth",
+    "es": "Atracadero / Resguardo",
+    "category": "SMCP",
+    "definition": {
+      "es": "1) Lugar asignado a un buque fondeado o atracado a muelle. 2) Espacio de mar libre que debe mantenerse por seguridad alrededor de un peligro o buque ('wide berth').",
+      "en": "1) The place assigned to a vessel when anchored or lying alongside a pier. 2) Sea room to be kept for safety around a vessel, rock, or platform."
+    },
+    "example": {
+      "es": "En la guardia de puente aplicamos el concepto de 'Atracadero / Resguardo' al evaluar la situación.",
+      "en": "On bridge watch we applied 'Berth' when assessing the navigational situation."
+    }
+  },
+  {
+    "id": "g-blind-sector",
+    "en": "Blind sector",
+    "es": "Sector ciego (de radar)",
+    "category": "SMCP",
+    "definition": {
+      "es": "Área alrededor del buque que el radar no puede explorar porque queda bloqueada por mástiles, chimenea o superestructura.",
+      "en": "An area which cannot be scanned by the ship's radar because it is shielded by parts of the superstructure or masts."
+    },
+    "example": {
+      "es": "En la guardia de puente aplicamos el concepto de 'Sector ciego (de radar)' al evaluar la situación.",
+      "en": "On bridge watch we applied 'Blind sector' when assessing the navigational situation."
+    }
+  },
+  {
+    "id": "g-capsize",
+    "en": "Capsize",
+    "es": "Zozobrar / Dar la vuelta de campana",
+    "category": "SMCP",
+    "definition": {
+      "es": "Volcarse una embarcación o buque en el agua por pérdida de estabilidad o escora excesiva.",
+      "en": "To turn over in the water due to loss of stability or excessive list."
+    },
+    "example": {
+      "es": "En la guardia de puente aplicamos el concepto de 'Zozobrar / Dar la vuelta de campana' al evaluar la situación.",
+      "en": "On bridge watch we applied 'Capsize' when assessing the navigational situation."
+    }
+  },
+  {
+    "id": "g-cpa-tcpa",
+    "en": "CPA / TCPA",
+    "es": "Punto y Tiempo de Máxima Aproximación",
+    "abbr": "CPA/TCPA",
+    "category": "SMCP",
+    "definition": {
+      "es": "Closest Point of Approach / Time to Closest Point of Approach: distancia mínima a la que pasará un blanco radar y tiempo restante para alcanzarla.",
+      "en": "Closest Point of Approach / Time to Closest Point of Approach: minimum passing distance to a tracked radar target and time remaining until that point."
+    },
+    "example": {
+      "es": "En la guardia de puente aplicamos el concepto de 'Punto y Tiempo de Máxima Aproximación' al evaluar la situación.",
+      "en": "On bridge watch we applied 'CPA / TCPA' when assessing the navigational situation."
+    }
+  },
+  {
+    "id": "g-crash-stop",
+    "en": "Crash-stop",
+    "es": "Parada de emergencia (Toda atrás)",
+    "category": "SMCP",
+    "definition": {
+      "es": "Maniobra de inversión de emergencia de la máquina principal de toda avante a toda atrás para evitar un abordaje.",
+      "en": "An emergency reversal operation of the main engine(s) to avoid a collision."
+    },
+    "example": {
+      "es": "En la guardia de puente aplicamos el concepto de 'Parada de emergencia (Toda atrás)' al evaluar la situación.",
+      "en": "On bridge watch we applied 'Crash-stop' when assessing the navigational situation."
+    }
+  },
+  {
+    "id": "g-datum",
+    "en": "Datum",
+    "es": "Datum (Punto de referencia)",
+    "category": "SMCP",
+    "definition": {
+      "es": "1) En SAR: posición más probable de un objeto o náufrago buscado en un instante dado. 2) En cartografía: plano de referencia de las sondas.",
+      "en": "1) In SAR: most probable position of a search target at a given time. 2) Chart reference plane to which depths are referenced."
+    },
+    "example": {
+      "es": "En la guardia de puente aplicamos el concepto de 'Datum (Punto de referencia)' al evaluar la situación.",
+      "en": "On bridge watch we applied 'Datum' when assessing the navigational situation."
+    }
+  },
+  {
+    "id": "g-derelict",
+    "en": "Derelict",
+    "es": "Buque abandonado a flote",
+    "category": "SMCP",
+    "definition": {
+      "es": "Buque que aún permanece a flote pero ha sido abandonado en el mar, constituyendo un peligro para la navegación.",
+      "en": "A vessel still afloat, abandoned at sea, posing a navigational hazard."
+    },
+    "example": {
+      "es": "En la guardia de puente aplicamos el concepto de 'Buque abandonado a flote' al evaluar la situación.",
+      "en": "On bridge watch we applied 'Derelict' when assessing the navigational situation."
+    }
+  },
+  {
+    "id": "g-draft",
+    "en": "Draft (Draught)",
+    "es": "Calado",
+    "category": "SMCP",
+    "definition": {
+      "es": "Profundidad vertical sumergida del casco medida desde la línea de flotación hasta la parte inferior de la quilla.",
+      "en": "Depth in water at which a vessel floats, measured from waterline to keel."
+    },
+    "example": {
+      "es": "En la guardia de puente aplicamos el concepto de 'Calado' al evaluar la situación.",
+      "en": "On bridge watch we applied 'Draft (Draught)' when assessing the navigational situation."
+    }
+  },
+  {
+    "id": "g-dragging-anchor",
+    "en": "Dragging (of anchor)",
+    "es": "Garrear (el ancla)",
+    "category": "SMCP",
+    "definition": {
+      "es": "Arrastre involuntario del ancla sobre el fondo marino porque ha perdido agarre y ya no sujeta al buque.",
+      "en": "Involuntary movement of an anchor over the sea bottom because it is no longer holding the vessel."
+    },
+    "example": {
+      "es": "En la guardia de puente aplicamos el concepto de 'Garrear (el ancla)' al evaluar la situación.",
+      "en": "On bridge watch we applied 'Dragging (of anchor)' when assessing the navigational situation."
+    }
+  },
+  {
+    "id": "g-dredging-anchor",
+    "en": "Dredging (of anchor)",
+    "es": "Arrastrar el ancla a propósito (Maniobra)",
+    "category": "SMCP",
+    "definition": {
+      "es": "Arrastre controlado y deliberado del ancla sobre el fondo marino para frenar o gobernar la proa durante una maniobra.",
+      "en": "Deliberate movement of an anchor over the sea bottom to control the movement of the vessel."
+    },
+    "example": {
+      "es": "En la guardia de puente aplicamos el concepto de 'Arrastrar el ancla a propósito (Maniobra)' al evaluar la situación.",
+      "en": "On bridge watch we applied 'Dredging (of anchor)' when assessing the navigational situation."
+    }
+  },
+  {
+    "id": "g-dsc",
+    "en": "Digital Selective Calling (DSC)",
+    "es": "Llamada Selectiva Digital (LSD / DSC)",
+    "abbr": "DSC",
+    "category": "SMCP",
+    "definition": {
+      "es": "Sistema digital del SMSSM (GMDSS) que envía alertas de socorro, urgencia o llamadas rutinarias identificando automáticamente el MMSI y la posición (p. ej. Canal 70 VHF).",
+      "en": "Digital calling system within GMDSS that transmits automated distress alerts and routine calls with MMSI and position (e.g. VHF Ch. 70)."
+    },
+    "example": {
+      "es": "Emitimos la alerta de socorro por DSC en VHF canal 70 y luego dimos el mensaje vocal en canal 16.",
+      "en": "We transmitted the DSC distress alert on VHF Channel 70 and followed up by voice on Channel 16."
+    }
+  },
+  {
+    "id": "g-epirb",
+    "en": "EPIRB",
+    "es": "Radiobaliza de Localización de Siniestros (RLS)",
+    "abbr": "EPIRB",
+    "category": "SMCP",
+    "definition": {
+      "es": "Emergency Position Indicating Radio Beacon: baliza satelital (406 MHz) de zafada libre que transmite la identidad y posición del buque siniestrado al sistema COSPAS-SARSAT.",
+      "en": "Emergency Position Indicating Radio Beacon transmitting distress alerts on 406 MHz via satellite to rescue centres."
+    },
+    "example": {
+      "es": "En la guardia de puente aplicamos el concepto de 'Radiobaliza de Localización de Siniestros (RLS)' al evaluar la situación.",
+      "en": "On bridge watch we applied 'EPIRB' when assessing the navigational situation."
+    }
+  },
+  {
+    "id": "g-eta-etd",
+    "en": "ETA / ETD",
+    "es": "Hora Estimada de Llegada / Salida",
+    "abbr": "ETA/ETD",
+    "category": "SMCP",
+    "definition": {
+      "es": "Estimated Time of Arrival (llegada estimada) y Estimated Time of Departure (salida estimada), expresadas normalmente en formato UTC de 24 horas.",
+      "en": "Estimated Time of Arrival and Estimated Time of Departure, normally stated in 24-hour UTC notation."
+    },
+    "example": {
+      "es": "En la guardia de puente aplicamos el concepto de 'Hora Estimada de Llegada / Salida' al evaluar la situación.",
+      "en": "On bridge watch we applied 'ETA / ETD' when assessing the navigational situation."
+    }
+  },
+  {
+    "id": "g-fathom-shackle",
+    "en": "Shackle / Fathom",
+    "es": "Grillete de cadena / Braza",
+    "category": "SMCP",
+    "definition": {
+      "es": "1 braza (fathom) equivale a 6 pies (~1,83 m). 1 grillete (shackle) de cadena de ancla mide 15 brazas (27,5 metros).",
+      "en": "One fathom equals 6 feet (~1.83 m). One shackle of anchor cable measures 15 fathoms (27.5 metres)."
+    },
+    "example": {
+      "es": "En la guardia de puente aplicamos el concepto de 'Grillete de cadena / Braza' al evaluar la situación.",
+      "en": "On bridge watch we applied 'Shackle / Fathom' when assessing the navigational situation."
+    }
+  },
+  {
+    "id": "g-freeboard",
+    "en": "Freeboard",
+    "es": "Francobordo",
+    "category": "NORMATIVA",
+    "definition": {
+      "es": "Distancia vertical medida en el costado desde la línea de flotación hasta la cubierta principal (cubierta de francobordo).",
+      "en": "Vertical distance measured at the ship's side from the waterline to the main/freeboard deck."
+    },
+    "example": {
+      "es": "En la guardia de puente aplicamos el concepto de 'Francobordo' al evaluar la situación.",
+      "en": "On bridge watch we applied 'Freeboard' when assessing the navigational situation."
+    }
+  },
+  {
+    "id": "g-gmdss",
+    "en": "GMDSS",
+    "es": "SMSSM (Sistema Mundial de Socorro y Seguridad Marítima)",
+    "abbr": "GMDSS",
+    "category": "SMCP",
+    "definition": {
+      "es": "Global Maritime Distress and Safety System: red internacional de comunicaciones satelitales y terrestres para alertas de socorro, SAR y avisos náuticos.",
+      "en": "Global Maritime Distress and Safety System: international safety radio system using satellite and terrestrial links for distress alerts and maritime safety info."
+    },
+    "example": {
+      "es": "En la guardia de puente aplicamos el concepto de 'SMSSM (Sistema Mundial de Socorro y Seguridad Marítima)' al evaluar la situación.",
+      "en": "On bridge watch we applied 'GMDSS' when assessing the navigational situation."
+    }
+  },
+  {
+    "id": "g-heading",
+    "en": "Heading",
+    "es": "Rumbo de proa (Aproamiento)",
+    "category": "SMCP",
+    "definition": {
+      "es": "Dirección horizontal hacia la que apunta la proa del buque en un instante dado, medida en grados desde el norte (000°–360°).",
+      "en": "The horizontal direction in which the vessel's bows point at a given moment, measured clockwise from north."
+    },
+    "example": {
+      "es": "En la guardia de puente aplicamos el concepto de 'Rumbo de proa (Aproamiento)' al evaluar la situación.",
+      "en": "On bridge watch we applied 'Heading' when assessing the navigational situation."
+    }
+  },
+  {
+    "id": "g-jettison",
+    "en": "Jettison (of cargo)",
+    "es": "Echazón (de carga)",
+    "category": "SMCP",
+    "definition": {
+      "es": "Arrojar carga por la borda en una emergencia extrema para aligerar el buque, reflotar tras una varada o mejorar la estabilidad. Nunca debe hacerse echazón de mercancías peligrosas OMI.",
+      "en": "To throw goods overboard in an emergency to lighten the vessel or improve stability. Never jettison IMO-Class dangerous cargo."
+    },
+    "example": {
+      "es": "En la guardia de puente aplicamos el concepto de 'Echazón (de carga)' al evaluar la situación.",
+      "en": "On bridge watch we applied 'Jettison (of cargo)' when assessing the navigational situation."
+    }
+  },
+  {
+    "id": "g-leeward-windward",
+    "en": "Leeward / Windward",
+    "es": "Sotavento / Barlovento",
+    "category": "SMCP",
+    "definition": {
+      "es": "Windward (barlovento) es el costado o dirección de donde viene el viento; Leeward (sotavento) es el costado resguardado hacia donde va el viento.",
+      "en": "Windward is the direction from which the wind blows; leeward is the sheltered side away from the wind."
+    },
+    "tip": {
+      "es": "Las escalas de práctico y maniobras de rescate suelen hacerse por sotavento (leeside) para resguardo.",
+      "en": "Pilot ladders and boat operations are normally rigged on the leeside for shelter."
+    },
+    "example": {
+      "es": "En la guardia de puente aplicamos el concepto de 'Sotavento / Barlovento' al evaluar la situación.",
+      "en": "On bridge watch we applied 'Leeward / Windward' when assessing the navigational situation."
+    }
+  },
+  {
+    "id": "g-leeway",
+    "en": "Leeway",
+    "es": "Abatimiento",
+    "category": "SMCP",
+    "definition": {
+      "es": "Desplazamiento lateral del buque hacia sotavento respecto al rumbo gobernado, causado por el empuje del viento.",
+      "en": "Vessel's sideways drift to leeward of the desired course caused by wind."
+    },
+    "example": {
+      "es": "En la guardia de puente aplicamos el concepto de 'Abatimiento' al evaluar la situación.",
+      "en": "On bridge watch we applied 'Leeway' when assessing the navigational situation."
+    }
+  },
+  {
+    "id": "g-list",
+    "en": "List",
+    "es": "Escora",
+    "category": "SMCP",
+    "definition": {
+      "es": "Inclinación transversal permanente o sostenida del buque hacia babor (port) o estribor (starboard).",
+      "en": "Inclination of a vessel to port side or starboard side."
+    },
+    "example": {
+      "es": "En la guardia de puente aplicamos el concepto de 'Escora' al evaluar la situación.",
+      "en": "On bridge watch we applied 'List' when assessing the navigational situation."
+    }
+  },
+  {
+    "id": "g-mayday",
+    "en": "MAYDAY",
+    "es": "MAYDAY (Señal de Socorro)",
+    "category": "SMCP",
+    "definition": {
+      "es": "Señal radiotelefónica internacional de socorro (repetida 3 veces) que indica peligro grave e inminente para el buque o personas, requiriendo auxilio inmediato.",
+      "en": "International distress signal (spoken three times) indicating grave and imminent danger to a vessel or persons requiring immediate assistance."
+    },
+    "example": {
+      "es": "En la guardia de puente aplicamos el concepto de 'MAYDAY (Señal de Socorro)' al evaluar la situación.",
+      "en": "On bridge watch we applied 'MAYDAY' when assessing the navigational situation."
+    }
+  },
+  {
+    "id": "g-pan-pan",
+    "en": "PAN PAN",
+    "es": "PAN PAN (Señal de Urgencia)",
+    "category": "SMCP",
+    "definition": {
+      "es": "Señal radiotelefónica de urgencia (repetida 3 veces) relativa a la seguridad de un buque o persona (avería de máquina, hombre al agua, consulta médica) sin peligro inminente de hundimiento.",
+      "en": "Urgency signal (spoken three times) concerning the safety of a vessel or person (e.g. engine failure, medical advice) without immediate distress."
+    },
+    "example": {
+      "es": "En la guardia de puente aplicamos el concepto de 'PAN PAN (Señal de Urgencia)' al evaluar la situación.",
+      "en": "On bridge watch we applied 'PAN PAN' when assessing the navigational situation."
+    }
+  },
+  {
+    "id": "g-securite",
+    "en": "SÉCURITÉ",
+    "es": "SÉCURITÉ (Señal de Seguridad)",
+    "category": "SMCP",
+    "definition": {
+      "es": "Señal radiotelefónica (repetida 3 veces) que anuncia un aviso náutico o meteorológico importante para la seguridad de la navegación.",
+      "en": "Safety signal (spoken three times) announcing an important navigational or meteorological warning."
+    },
+    "example": {
+      "es": "En la guardia de puente aplicamos el concepto de 'SÉCURITÉ (Señal de Seguridad)' al evaluar la situación.",
+      "en": "On bridge watch we applied 'SÉCURITÉ' when assessing the navigational situation."
+    }
+  },
+  {
+    "id": "g-seelonce",
+    "en": "Seelonce Mayday / Distress",
+    "es": "Silencio radioeléctrico de socorro",
+    "category": "SMCP",
+    "definition": {
+      "es": "Expresión utilizada por la estación controladora del tráfico de socorro para imponer silencio inmediato a estaciones que interfieran en la frecuencia.",
+      "en": "Phrase used by the distress controlling station to impose radio silence on interfering stations."
+    },
+    "example": {
+      "es": "En la guardia de puente aplicamos el concepto de 'Silencio radioeléctrico de socorro' al evaluar la situación.",
+      "en": "On bridge watch we applied 'Seelonce Mayday / Distress' when assessing the navigational situation."
+    }
+  },
+  {
+    "id": "g-message-markers",
+    "en": "Message Markers",
+    "es": "Indicadores de mensaje (SMCP)",
+    "category": "SMCP",
+    "definition": {
+      "es": "Ocho palabras clave que preceden un mensaje VHF/VTS para dejar clara su intención: INSTRUCTION, ADVICE, WARNING, INFORMATION, QUESTION, ANSWER, REQUEST e INTENTION.",
+      "en": "Eight standardized keywords preceding VHF/VTS messages: INSTRUCTION, ADVICE, WARNING, INFORMATION, QUESTION, ANSWER, REQUEST, and INTENTION."
+    },
+    "example": {
+      "es": "En la guardia de puente aplicamos el concepto de 'Indicadores de mensaje (SMCP)' al evaluar la situación.",
+      "en": "On bridge watch we applied 'Message Markers' when assessing the navigational situation."
+    }
+  },
+  {
+    "id": "g-mmsi",
+    "en": "MMSI",
+    "es": "Identidad del Servicio Móvil Marítimo (MMSI)",
+    "abbr": "MMSI",
+    "category": "SMCP",
+    "definition": {
+      "es": "Código numérico único de 9 dígitos que identifica a un buque o estación costera en sistemas DSC, AIS y radiobalizas.",
+      "en": "Unique 9-digit Maritime Mobile Service Identity number identifying a ship or coast station in DSC, AIS, and EPIRBs."
+    },
+    "example": {
+      "es": "En la guardia de puente aplicamos el concepto de 'Identidad del Servicio Móvil Marítimo (MMSI)' al evaluar la situación.",
+      "en": "On bridge watch we applied 'MMSI' when assessing the navigational situation."
+    }
+  },
+  {
+    "id": "g-mrcc",
+    "en": "MRCC",
+    "es": "Centro de Coordinación de Salvamento Marítimo",
+    "abbr": "MRCC",
+    "category": "SMCP",
+    "definition": {
+      "es": "Maritime Rescue Co-ordination Centre: autoridad en tierra encargada de organizar y coordinar las operaciones de búsqueda y salvamento (SAR) en su región.",
+      "en": "Maritime Rescue Co-ordination Centre: land-based authority responsible for organizing and co-ordinating SAR operations within a region."
+    },
+    "example": {
+      "es": "En la guardia de puente aplicamos el concepto de 'Centro de Coordinación de Salvamento Marítimo' al evaluar la situación.",
+      "en": "On bridge watch we applied 'MRCC' when assessing the navigational situation."
+    }
+  },
+  {
+    "id": "g-osc",
+    "en": "On-Scene Co-ordinator (OSC)",
+    "es": "Coordinador en el Lugar del Siniestro (OSC)",
+    "abbr": "OSC",
+    "category": "SMCP",
+    "definition": {
+      "es": "Persona o buque designado para coordinar en el sitio las operaciones de búsqueda y salvamento (patrones de búsqueda, velocidades y comunicaciones).",
+      "en": "Person or vessel designated to co-ordinate search and rescue operations within a specified search area."
+    },
+    "example": {
+      "es": "En la guardia de puente aplicamos el concepto de 'Coordinador en el Lugar del Siniestro (OSC)' al evaluar la situación.",
+      "en": "On bridge watch we applied 'On-Scene Co-ordinator (OSC)' when assessing the navigational situation."
+    }
+  },
+  {
+    "id": "g-nuc",
+    "en": "Not Under Command (NUC)",
+    "es": "Buque Sin Gobierno",
+    "abbr": "NUC",
+    "category": "SMCP",
+    "definition": {
+      "es": "Buque que por circunstancias excepcionales (avería de timón o máquina) es incapaz de maniobrar como exige el Reglamento Internacional para Prevenir Abordajes (COLREG).",
+      "en": "A vessel which through exceptional circumstances is unable to manoeuvre as required by COLREGS."
+    },
+    "example": {
+      "es": "En la guardia de puente aplicamos el concepto de 'Buque Sin Gobierno' al evaluar la situación.",
+      "en": "On bridge watch we applied 'Not Under Command (NUC)' when assessing the navigational situation."
+    }
+  },
+  {
+    "id": "g-reported-located",
+    "en": "Reported vs. Located",
+    "es": "Notificado (Reported) vs. Localizado (Located)",
+    "category": "SMCP",
+    "definition": {
+      "es": "En avisos náuticos SMCP: REPORTED indica posición aún no confirmada; LOCATED indica posición confirmada por levantamiento hidrográfico u otro medio.",
+      "en": "In SMCP navigational warnings: REPORTED means position unconfirmed; LOCATED means position confirmed by survey or other means."
+    },
+    "example": {
+      "es": "En la guardia de puente aplicamos el concepto de 'Notificado (Reported) vs. Localizado (Located)' al evaluar la situación.",
+      "en": "On bridge watch we applied 'Reported vs. Located' when assessing the navigational situation."
+    }
+  },
+  {
+    "id": "g-sart",
+    "en": "SART",
+    "es": "Respondedor de Radar de Búsqueda y Salvamento",
+    "abbr": "SART",
+    "category": "LSA",
+    "definition": {
+      "es": "Search and Rescue Transponder: dispositivo portátil llevado a botes/balsas que responde a radares banda X (9 GHz) generando una línea de 12 puntos en la pantalla del buque rescatista.",
+      "en": "Search and Rescue Transponder carried to survival craft; responds to X-band (9 GHz) radar with a line of 12 blips pointing to the survivors."
+    },
+    "example": {
+      "es": "En la guardia de puente aplicamos el concepto de 'Respondedor de Radar de Búsqueda y Salvamento' al evaluar la situación.",
+      "en": "On bridge watch we applied 'SART' when assessing the navigational situation."
+    }
+  },
+  {
+    "id": "g-underway",
+    "en": "Underway",
+    "es": "En navegación (Sin fondear ni amarrado)",
+    "category": "SMCP",
+    "definition": {
+      "es": "Describe a un buque que no está fondeado, ni amarrado a tierra, ni varado (aunque tenga máquinas paradas sin arrancada).",
+      "en": "Describes a vessel which is not at anchor, not made fast to the shore, and not aground."
+    },
+    "example": {
+      "es": "En la guardia de puente aplicamos el concepto de 'En navegación (Sin fondear ni amarrado)' al evaluar la situación.",
+      "en": "On bridge watch we applied 'Underway' when assessing the navigational situation."
+    }
+  },
+  {
+    "id": "g-wheel-orders",
+    "en": "Meet her / Steady / Midships",
+    "es": "Aguanta la caída / Firme / A la vía (Timón)",
+    "category": "SMCP",
+    "definition": {
+      "es": "Órdenes SMCP al timonel: 'Midships' = timón a 0°; 'Meet her' = frenar la caída de la proa en una guiñada; 'Steady' = reducir la caída tan rápido como sea posible.",
+      "en": "Standard wheel orders: 'Midships' = rudder fore and aft; 'Meet her' = check swing of vessel's head; 'Steady' = reduce swing as rapidly as possible."
+    },
+    "example": {
+      "es": "En la guardia de puente aplicamos el concepto de 'Aguanta la caída / Firme / A la vía (Timón)' al evaluar la situación.",
+      "en": "On bridge watch we applied 'Meet her / Steady / Midships' when assessing the navigational situation."
+    }
+  },
+  {
+    "id": "g-vts",
+    "en": "Vessel Traffic Service (VTS)",
+    "es": "Servicio de Tráfico Marítimo (STM / VTS)",
+    "abbr": "VTS",
+    "category": "VTS",
+    "definition": {
+      "es": "Servicio implantado por una autoridad competente para mejorar la seguridad y eficiencia del tráfico marítimo y proteger el medio ambiente en zonas de acceso o canales.",
+      "en": "Services designed by a competent authority to improve the safety and efficiency of vessel traffic and protect the environment."
+    },
+    "example": {
+      "es": "En la guardia de puente aplicamos el concepto de 'Servicio de Tráfico Marítimo (STM / VTS)' al evaluar la situación.",
+      "en": "On bridge watch we applied 'Vessel Traffic Service (VTS)' when assessing the navigational situation."
+    }
+  },
+  {
+    "id": "g-fairway",
+    "en": "Fairway",
+    "es": "Canal navegable / Canal de acceso",
+    "category": "VTS",
+    "definition": {
+      "es": "Parte navegable y balizada de una vía acuática, río o acceso portuario destinada al tránsito seguro de buques.",
+      "en": "The navigable part of a waterway or port approach."
+    },
+    "example": {
+      "es": "En la guardia de puente aplicamos el concepto de 'Canal navegable / Canal de acceso' al evaluar la situación.",
+      "en": "On bridge watch we applied 'Fairway' when assessing the navigational situation."
+    }
+  },
+  {
+    "id": "g-tss",
+    "en": "Traffic Separation Scheme (TSS)",
+    "es": "Dispositivo de Separación del Tráfico (DST)",
+    "abbr": "TSS",
+    "category": "VTS",
+    "definition": {
+      "es": "Medida de organización del tráfico que separa corrientes opuestas mediante vías de circulación de sentido único y una zona/línea de separación (Regla 10 COLREG).",
+      "en": "A routeing measure aimed at separating opposing streams of traffic by establishing one-way traffic lanes and separation zones (COLREGS Rule 10)."
+    },
+    "example": {
+      "es": "Ingresamos al carril northbound del TSS y mantuvimos escucha continua en el canal VHF asignado.",
+      "en": "We entered the northbound lane of the TSS and maintained continuous watch on the assigned VHF channel."
+    }
+  },
+  {
+    "id": "g-itz",
+    "en": "Inshore Traffic Zone (ITZ)",
+    "es": "Zona de Navegación Costera (ITZ)",
+    "abbr": "ITZ",
+    "category": "VTS",
+    "definition": {
+      "es": "Área designada entre el límite terrestre de un Dispositivo de Separación del Tráfico (TSS) y la costa adyacente, reservada principalmente al tráfico costero local.",
+      "en": "A designated area between the landward boundary of a TSS and the adjacent coast, mainly for local coastal traffic."
+    },
+    "example": {
+      "es": "En la guardia de puente aplicamos el concepto de 'Zona de Navegación Costera (ITZ)' al evaluar la situación.",
+      "en": "On bridge watch we applied 'Inshore Traffic Zone (ITZ)' when assessing the navigational situation."
+    }
+  },
+  {
+    "id": "g-waypoint",
+    "en": "Waypoint / Reporting point",
+    "es": "Punto de derrota / Punto de notificación",
+    "category": "VTS",
+    "definition": {
+      "es": "Waypoint: posición geográfica del plan de viaje por donde debe pasar o cambiar de rumbo el buque. Reporting point: punto obligatorio donde se notifica posición al VTS.",
+      "en": "Waypoint: planned voyage position to pass or alter course. Reporting point: mark/position where vessels must report to VTS."
+    },
+    "example": {
+      "es": "En la guardia de puente aplicamos el concepto de 'Punto de derrota / Punto de notificación' al evaluar la situación.",
+      "en": "On bridge watch we applied 'Waypoint / Reporting point' when assessing the navigational situation."
+    }
+  },
+  {
+    "id": "g-ukc",
+    "en": "Under-Keel Clearance (UKC)",
+    "es": "Sonda bajo la quilla (Resguardo bajo quilla)",
+    "abbr": "UKC",
+    "category": "VTS",
+    "definition": {
+      "es": "Distancia vertical libre de agua entre la parte más baja de la quilla del buque y el fondo marino.",
+      "en": "Vertical clearance between the lowest point of the ship's keel and the seabed."
+    },
+    "example": {
+      "es": "Confirmamos un UKC positivo de 2.4 metros antes de cruzar el banco de arena con marea llena.",
+      "en": "We confirmed a positive UKC of 2.4 metres before crossing the shoal at high water."
+    }
+  },
+  {
+    "id": "g-muster-list",
+    "en": "Muster List",
+    "es": "Cuadro de Obligaciones",
+    "category": "LSA",
+    "definition": {
+      "es": "Documento oficial obligatorio exhibido en lugares visibles (puente, máquinas, alojamientos) que asigna a cada tripulante su puesto, señales de alarma y funciones en emergencias.",
+      "en": "Official document posted in conspicuous places assigning every crew member their emergency station, alarm signals, and specific duties."
+    },
+    "example": {
+      "es": "En la guardia de puente aplicamos el concepto de 'Cuadro de Obligaciones' al evaluar la situación.",
+      "en": "On bridge watch we applied 'Muster List' when assessing the navigational situation."
+    }
+  },
+  {
+    "id": "g-general-alarm",
+    "en": "General Emergency Alarm",
+    "es": "Alarma General de Emergencia",
+    "category": "LSA",
+    "definition": {
+      "es": "Señal sonora SOLAS consistente en siete o más pitadas cortas seguidas de una pitada prolongada en el pito del buque y en el sistema de campanas/timbres internos.",
+      "en": "SOLAS sound signal consisting of seven or more short blasts followed by one prolonged blast on the ship's whistle and internal alarm bells."
+    },
+    "example": {
+      "es": "En la guardia de puente aplicamos el concepto de 'Alarma General de Emergencia' al evaluar la situación.",
+      "en": "On bridge watch we applied 'General Emergency Alarm' when assessing the navigational situation."
+    }
+  },
+  {
+    "id": "g-hru",
+    "en": "Hydrostatic Release Unit (HRU)",
+    "es": "Unidad de Zafada Hidrostática (HRU)",
+    "abbr": "HRU",
+    "category": "LSA",
+    "definition": {
+      "es": "Dispositivo accionado por la presión del agua entre 1,5 y 4 metros de profundidad que libera automáticamente balsas salvavidas o radiobalizas EPIRB si el buque se hunde.",
+      "en": "Water-pressure actuated device that automatically releases liferafts or EPIRBs at a depth of 1.5 to 4 metres if a ship sinks."
+    },
+    "example": {
+      "es": "En la guardia de puente aplicamos el concepto de 'Unidad de Zafada Hidrostática (HRU)' al evaluar la situación.",
+      "en": "On bridge watch we applied 'Hydrostatic Release Unit (HRU)' when assessing the navigational situation."
+    }
+  },
+  {
+    "id": "g-weak-link",
+    "en": "Weak link",
+    "es": "Enlace débil",
+    "category": "LSA",
+    "definition": {
+      "es": "Eslabón calibrado (rotura a 2,2 ± 0,4 kN) que conecta la boza de la balsa al buque en sistemas de zafada libre: aguanta lo suficiente para inflar la balsa y luego se rompe para que no se hunda con el barco.",
+      "en": "Calibrated link (breaking strength 2.2 ± 0.4 kN) in float-free liferaft arrangements: strong enough to trigger inflation, then breaks so the raft floats free."
+    },
+    "example": {
+      "es": "En la guardia de puente aplicamos el concepto de 'Enlace débil' al evaluar la situación.",
+      "en": "On bridge watch we applied 'Weak link' when assessing the navigational situation."
+    }
+  },
+  {
+    "id": "g-painter",
+    "en": "Painter",
+    "es": "Boza (de balsa o bote)",
+    "category": "LSA",
+    "definition": {
+      "es": "Cabo fijado a la proa de un bote o al contenedor de una balsa salvavidas. En balsas inflables, al halar la boza se dispara la botella de gas de inflado.",
+      "en": "Line attached to the bow of a boat or a liferaft. On inflatable liferafts, pulling the painter activates the CO2/N2 inflation cylinder."
+    },
+    "example": {
+      "es": "En la guardia de puente aplicamos el concepto de 'Boza (de balsa o bote)' al evaluar la situación.",
+      "en": "On bridge watch we applied 'Painter' when assessing the navigational situation."
+    }
+  },
+  {
+    "id": "g-tpa",
+    "en": "Thermal Protective Aid (TPA)",
+    "es": "Ayuda Térmica",
+    "abbr": "TPA",
+    "category": "LSA",
+    "definition": {
+      "es": "Saco o traje impermeable de material de baja conductividad térmica que se viste sobre el chaleco salvavidas para reducir pérdida de calor corporal. Las balsas llevan al menos para el 10% (mín. 2).",
+      "en": "Waterproof bag or suit of low thermal conductivity worn over a lifejacket to reduce body heat loss. Liferafts carry TPAs for 10% of capacity (minimum 2)."
+    },
+    "example": {
+      "es": "En la guardia de puente aplicamos el concepto de 'Ayuda Térmica' al evaluar la situación.",
+      "en": "On bridge watch we applied 'Thermal Protective Aid (TPA)' when assessing the navigational situation."
+    }
+  },
+  {
+    "id": "g-immersion-suit",
+    "en": "Immersion suit",
+    "es": "Traje de inmersión",
+    "category": "LSA",
+    "definition": {
+      "es": "Traje protector estanco diseñado para reducir la pérdida de calor corporal en aguas frías. Debe poder colocarse sin ayuda en máx. 2 minutos y soportar saltos desde 4,5 m.",
+      "en": "Protective waterproof suit reducing body heat loss in cold water. Must be donned unaided within 2 minutes and withstand a 4.5 m jump."
+    },
+    "example": {
+      "es": "En la guardia de puente aplicamos el concepto de 'Traje de inmersión' al evaluar la situación.",
+      "en": "On bridge watch we applied 'Immersion suit' when assessing the navigational situation."
+    }
+  },
+  {
+    "id": "g-anti-exposure-suit",
+    "en": "Anti-exposure suit",
+    "es": "Traje de protección contra la intemperie",
+    "category": "LSA",
+    "definition": {
+      "es": "Traje térmico con mayor movilidad que un traje de inmersión, diseñado para tripulantes de botes de rescate y equipos de sistemas de evacuación marinos (MES). Incluye luz y silbato.",
+      "en": "Protective thermal suit offering full mobility for rescue boat crews and MES parties; equipped with light and whistle."
+    },
+    "example": {
+      "es": "En la guardia de puente aplicamos el concepto de 'Traje de protección contra la intemperie' al evaluar la situación.",
+      "en": "On bridge watch we applied 'Anti-exposure suit' when assessing the navigational situation."
+    }
+  },
+  {
+    "id": "g-help-position",
+    "en": "HELP Position",
+    "es": "Posición HELP (Reducción de pérdida de calor)",
+    "abbr": "HELP",
+    "category": "LSA",
+    "definition": {
+      "es": "Heat Escape Lessening Posture: postura en el agua con rodillas dobladas hacia el pecho y brazos cruzados protegiendo axilas, pecho e ingles para retrasar la hipotermia.",
+      "en": "Heat Escape Lessening Posture: knees drawn to chest and arms folded across chest in cold water to protect high heat-loss areas."
+    },
+    "example": {
+      "es": "En la guardia de puente aplicamos el concepto de 'Posición HELP (Reducción de pérdida de calor)' al evaluar la situación.",
+      "en": "On bridge watch we applied 'HELP Position' when assessing the navigational situation."
+    }
+  },
+  {
+    "id": "g-davit-liferaft",
+    "en": "Davit-launched liferaft",
+    "es": "Balsa salvavidas lanzada por pescante",
+    "category": "LSA",
+    "definition": {
+      "es": "Balsa inflable que se infla y aborda en seco a nivel de cubierta y se arría al agua mediante un pescante. Debe poder embarcar toda su dotación en menos de 3 minutos.",
+      "en": "Inflatable liferaft inflated and boarded at deck level and lowered by davit. Must allow full complement boarding in under 3 minutes."
+    },
+    "example": {
+      "es": "En la guardia de puente aplicamos el concepto de 'Balsa salvavidas lanzada por pescante' al evaluar la situación.",
+      "en": "On bridge watch we applied 'Davit-launched liferaft' when assessing the navigational situation."
+    }
+  },
+  {
+    "id": "g-mes",
+    "en": "Marine Evacuation System (MES)",
+    "es": "Sistema de Evacuación Marino (MES)",
+    "abbr": "MES",
+    "category": "LSA",
+    "definition": {
+      "es": "Rampa inflable o conducto vertical conectado a balsas salvavidas de gran capacidad que permite evacuar rápidamente pasajeros/tripulación y puede ser desplegado por una sola persona.",
+      "en": "Inflatable slide or chute system transferring persons quickly from embarkation deck to floating liferafts; deployable by one person."
+    },
+    "example": {
+      "es": "En la guardia de puente aplicamos el concepto de 'Sistema de Evacuación Marino (MES)' al evaluar la situación.",
+      "en": "On bridge watch we applied 'Marine Evacuation System (MES)' when assessing the navigational situation."
+    }
+  },
+  {
+    "id": "g-sea-anchor",
+    "en": "Sea anchor (Drogue)",
+    "es": "Ancla de capa",
+    "category": "LSA",
+    "definition": {
+      "es": "Dispositivo cónico de lona arrojado al agua desde una balsa o bote para reducir la deriva, mantener la proa orientada al oleaje y evitar que zozobre.",
+      "en": "Conical canvas device streamed in the water from a liferaft/lifeboat to reduce drift and keep the craft steady into the waves."
+    },
+    "example": {
+      "es": "En la guardia de puente aplicamos el concepto de 'Ancla de capa' al evaluar la situación.",
+      "en": "On bridge watch we applied 'Sea anchor (Drogue)' when assessing the navigational situation."
+    }
+  },
+  {
+    "id": "g-solas-pack",
+    "en": "SOLAS A Pack / B Pack",
+    "es": "Paquete de emergencia SOLAS A / B",
+    "category": "LSA",
+    "definition": {
+      "es": "Equipo estándar de balsas salvavidas. SOLAS A (viajes largos): 1,5 L agua/pers., 10 000 kJ ración/pers., 4 cohetes, 6 bengalas, 2 humos. SOLAS B (viajes cortos): mitad de pirotecnia y sin raciones/agua estándar.",
+      "en": "Standard liferaft equipment packs. SOLAS A (long voyages): 1.5 L water & 10,000 kJ rations per person, 4 rockets, 6 flares, 2 smokes. SOLAS B (short voyages): reduced pyrotechnics."
+    },
+    "example": {
+      "es": "En la guardia de puente aplicamos el concepto de 'Paquete de emergencia SOLAS A / B' al evaluar la situación.",
+      "en": "On bridge watch we applied 'SOLAS A Pack / B Pack' when assessing the navigational situation."
+    }
+  },
+  {
+    "id": "g-grabline",
+    "en": "Grabline",
+    "es": "Guirnalda salvavidas",
+    "category": "LSA",
+    "definition": {
+      "es": "Cabo perimetral sujeto en 4 puntos equidistantes alrededor de un aro salvavidas, cuya longitud mínima es 4 veces el diámetro exterior del aro.",
+      "en": "Buoyant line secured at 4 equidistant points around a lifebuoy, with a length of at least 4 times the outer diameter."
+    },
+    "example": {
+      "es": "En la guardia de puente aplicamos el concepto de 'Guirnalda salvavidas' al evaluar la situación.",
+      "en": "On bridge watch we applied 'Grabline' when assessing the navigational situation."
+    }
+  },
+  {
+    "id": "g-fire-tetrahedron",
+    "en": "Fire Tetrahedron",
+    "es": "Tetraedro del fuego",
+    "category": "FFS",
+    "definition": {
+      "es": "Los cuatro elementos necesarios para mantener un incendio: Combustible, Oxígeno (comburente), Calor y Reacción en cadena. Eliminar cualquiera de ellos apaga el fuego.",
+      "en": "The four elements required to sustain fire: Fuel, Oxygen, Heat, and Chemical Chain Reaction. Removing any one extinguishes the fire."
+    },
+    "example": {
+      "es": "Durante la guardia en sala de máquinas verificamos el estado de 'Tetraedro del fuego' antes de iniciar la maniobra.",
+      "en": "During engine room watch we verified 'Fire Tetrahedron' before starting manoeuvring."
+    }
+  },
+  {
+    "id": "g-fire-classes",
+    "en": "Fire Classes (A, B, C, D)",
+    "es": "Clases de fuego (A, B, C, D)",
+    "category": "FFS",
+    "definition": {
+      "es": "Según norma europea EN 2: Clase A = sólidos (madera, papel); Clase B = líquidos inflamables (aceite, combustible); Clase C = gases (propano, acetileno); Clase D = metales combustibles (magnesio, sodio).",
+      "en": "Under European Standard EN 2: Class A = solid combustibles; Class B = flammable liquids; Class C = flammable gases; Class D = combustible metals."
+    },
+    "example": {
+      "es": "Durante la guardia en sala de máquinas verificamos el estado de 'Clases de fuego (A, B, C, D)' antes de iniciar la maniobra.",
+      "en": "During engine room watch we verified 'Fire Classes (A, B, C, D)' before starting manoeuvring."
+    }
+  },
+  {
+    "id": "g-flash-point",
+    "en": "Flash point",
+    "es": "Punto de inflamación",
+    "category": "FFS",
+    "definition": {
+      "es": "Temperatura mínima a la cual un líquido desprende suficientes vapores para formar una mezcla inflamable capaz de producir un destello ante una fuente de ignición. En buques, el combustible general debe tener ≥ 60 °C (≥ 43 °C en generador de emergencia).",
+      "en": "Lowest temperature at which a liquid gives off sufficient vapour to ignite briefly with an ignition source. General ship fuel minimum: 60 °C (43 °C for emergency generators)."
+    },
+    "example": {
+      "es": "Durante la guardia en sala de máquinas verificamos el estado de 'Punto de inflamación' antes de iniciar la maniobra.",
+      "en": "During engine room watch we verified 'Flash point' before starting manoeuvring."
+    }
+  },
+  {
+    "id": "g-fire-point",
+    "en": "Fire point",
+    "es": "Punto de combustión",
+    "category": "FFS",
+    "definition": {
+      "es": "Temperatura mínima (ligeramente superior al flash point) a la cual los vapores de un combustible continúan ardiendo de forma sostenida tras retirar la fuente de ignición.",
+      "en": "Lowest temperature at which fuel vapours sustain continuous combustion even after the ignition source is removed."
+    },
+    "example": {
+      "es": "Durante la guardia en sala de máquinas verificamos el estado de 'Punto de combustión' antes de iniciar la maniobra.",
+      "en": "During engine room watch we verified 'Fire point' before starting manoeuvring."
+    }
+  },
+  {
+    "id": "g-bleve",
+    "en": "BLEVE",
+    "es": "BLEVE (Explosión de Vapor en Expansión de Líquido en Ebullición)",
+    "abbr": "BLEVE",
+    "category": "FFS",
+    "definition": {
+      "es": "Boiling Liquid Expanding Vapor Explosion: explosión devastadora al romperse un tanque presurizado que contiene gas licuado expuesto a calor extremo.",
+      "en": "Boiling Liquid Expanding Vapor Explosion: catastrophic rupture of a pressurized container holding liquefied gas exposed to intense heat."
+    },
+    "example": {
+      "es": "Durante la guardia en sala de máquinas verificamos el estado de 'BLEVE (Explosión de Vapor en Expansión de Líquido en Ebullición)' antes de iniciar la maniobra.",
+      "en": "During engine room watch we verified 'BLEVE' before starting manoeuvring."
+    }
+  },
+  {
+    "id": "g-boilover",
+    "en": "Boilover",
+    "es": "Boilover (Rebosamiento por ebullición)",
+    "category": "FFS",
+    "definition": {
+      "es": "Expulsión violenta de crudo o hidrocarburo ardiendo fuera de un tanque cuando la onda de calor alcanza agua acumulada en el fondo y la vaporiza súbitamente.",
+      "en": "Violent ejection of burning oil from a tank when the heat wave reaches water at the tank bottom and flashes it into steam."
+    },
+    "example": {
+      "es": "Durante la guardia en sala de máquinas verificamos el estado de 'Boilover (Rebosamiento por ebullición)' antes de iniciar la maniobra.",
+      "en": "During engine room watch we verified 'Boilover' before starting manoeuvring."
+    }
+  },
+  {
+    "id": "g-isc",
+    "en": "International Shore Connection (ISC)",
+    "es": "Conexión Internacional a Tierra",
+    "abbr": "ISC",
+    "category": "FFS",
+    "definition": {
+      "es": "Brida universal normalizada por SOLAS (guardada en lugar accesible junto a la escala real) que permite acoplar mangueras de bomberos del puerto a la red contra incendios del buque.",
+      "en": "Standardized SOLAS flange (kept accessible near the gangway) allowing shore fire brigades to connect to the ship's fire main."
+    },
+    "example": {
+      "es": "Durante la guardia en sala de máquinas verificamos el estado de 'Conexión Internacional a Tierra' antes de iniciar la maniobra.",
+      "en": "During engine room watch we verified 'International Shore Connection (ISC)' before starting manoeuvring."
+    }
+  },
+  {
+    "id": "g-class-divisions",
+    "en": "A, B & C Class Divisions",
+    "es": "Divisiones cortafuegos Clase A, B y C",
+    "category": "FFS",
+    "definition": {
+      "es": "Clase A: acero o equivalente que impide paso de humo y llamas 60 min (A-60, A-30, A-15, A-0). Clase B: incombustible que impide paso de llamas 30 min. Clase C: material incombustible aprobado sin ensayo térmico.",
+      "en": "Class A: steel/equivalent preventing smoke & flame for 60 min. Class B: non-combustible preventing flame for 30 min. Class C: approved non-combustible material."
+    },
+    "example": {
+      "es": "Durante la guardia en sala de máquinas verificamos el estado de 'Divisiones cortafuegos Clase A, B y C' antes de iniciar la maniobra.",
+      "en": "During engine room watch we verified 'A, B & C Class Divisions' before starting manoeuvring."
+    }
+  },
+  {
+    "id": "g-bulkhead-deck",
+    "en": "Bulkhead deck",
+    "es": "Cubierta de mamparos",
+    "category": "FFS",
+    "definition": {
+      "es": "La cubierta más alta hasta la cual llegan los mamparos transversales estancos del buque.",
+      "en": "The uppermost deck to which transverse watertight bulkheads are carried."
+    },
+    "example": {
+      "es": "Durante la guardia en sala de máquinas verificamos el estado de 'Cubierta de mamparos' antes de iniciar la maniobra.",
+      "en": "During engine room watch we verified 'Bulkhead deck' before starting manoeuvring."
+    }
+  },
+  {
+    "id": "g-mvz",
+    "en": "Main Vertical Zone (MVZ)",
+    "es": "Zona Vertical Principal",
+    "abbr": "MVZ",
+    "category": "FFS",
+    "definition": {
+      "es": "Secciones en las que se divide el casco y superestructura mediante divisiones Clase A (longitud máxima habitual de 40 m) para contener incendios.",
+      "en": "Sections dividing hull and superstructure by Class A divisions (normally max 40 m long) to contain fire spread."
+    },
+    "example": {
+      "es": "Durante la guardia en sala de máquinas verificamos el estado de 'Zona Vertical Principal' antes de iniciar la maniobra.",
+      "en": "During engine room watch we verified 'Main Vertical Zone (MVZ)' before starting manoeuvring."
+    }
+  },
+  {
+    "id": "g-scba",
+    "en": "SCBA (Self-Contained Breathing Apparatus)",
+    "es": "ERA (Equipo de Respiración Autónomo)",
+    "abbr": "SCBA",
+    "category": "FFS",
+    "definition": {
+      "es": "Equipo de aire comprimido de presión positiva (capacidad mínima SOLAS de 1 200 L de aire libre / ~30 min) que protege al bombero frente a humos tóxicos y falta de oxígeno.",
+      "en": "Positive-pressure compressed-air breathing apparatus (min. 1,200 L free air / ~30 min under SOLAS) protecting firefighters from toxic smoke."
+    },
+    "example": {
+      "es": "Durante la guardia en sala de máquinas verificamos el estado de 'ERA (Equipo de Respiración Autónomo)' antes de iniciar la maniobra.",
+      "en": "During engine room watch we verified 'SCBA (Self-Contained Breathing Apparatus)' before starting manoeuvring."
+    }
+  },
+  {
+    "id": "g-smothering",
+    "en": "Smothering",
+    "es": "Sofocación",
+    "category": "FFS",
+    "definition": {
+      "es": "Método de extinción que impide el contacto entre los vapores del combustible y el oxígeno (usado por CO2, espuma y mantas ignífugas).",
+      "en": "Extinguishing method that separates fuel vapours from oxygen or lowers oxygen concentration below combustion limits (used by CO2 and foam)."
+    },
+    "example": {
+      "es": "Durante la guardia en sala de máquinas verificamos el estado de 'Sofocación' antes de iniciar la maniobra.",
+      "en": "During engine room watch we verified 'Smothering' before starting manoeuvring."
+    }
+  },
+  {
+    "id": "g-polar-liquid",
+    "en": "Polar liquid (Polar solvent)",
+    "es": "Líquido polar (Solvente polar)",
+    "category": "FFS",
+    "definition": {
+      "es": "Líquido inflamable miscible con el agua (como alcoholes o acetona) que destruye la espuma común; requiere espuma antialcohol (AR-AFFF).",
+      "en": "Flammable liquid that mixes with water (e.g. alcohols, ketones) and breaks down regular foam; requires alcohol-resistant foam."
+    },
+    "example": {
+      "es": "Durante la guardia en sala de máquinas verificamos el estado de 'Líquido polar (Solvente polar)' antes de iniciar la maniobra.",
+      "en": "During engine room watch we verified 'Polar liquid (Polar solvent)' before starting manoeuvring."
+    }
+  },
+  {
+    "id": "g-central-cooling",
+    "en": "Central cooling system",
+    "es": "Sistema de enfriamiento central",
+    "category": "ES",
+    "definition": {
+      "es": "Sistema con circuitos cerrados de agua dulce (HT alta temperatura y LT baja temperatura) enfriados por un único enfriador central de agua de mar, reduciendo corrosión y mantenimiento.",
+      "en": "Closed freshwater cooling system (HT and LT circuits) cooled by a common seawater central cooler, minimizing corrosion and maintenance."
+    },
+    "example": {
+      "es": "Durante la guardia en sala de máquinas verificamos el estado de 'Sistema de enfriamiento central' antes de iniciar la maniobra.",
+      "en": "During engine room watch we verified 'Central cooling system' before starting manoeuvring."
+    }
+  },
+  {
+    "id": "g-ows",
+    "en": "Oily Water Separator (OWS)",
+    "es": "Separador de Agua Oleosa (OWS)",
+    "abbr": "OWS",
+    "category": "ES",
+    "definition": {
+      "es": "Equipo que separa hidrocarburos del agua de sentina de máquinas antes de descargarla al mar, asegurando un contenido máximo de 15 ppm según MARPOL Anexo I.",
+      "en": "Equipment separating oil from machinery space bilge water prior to overboard discharge, ensuring effluent stays at or below 15 ppm per MARPOL Annex I."
+    },
+    "example": {
+      "es": "Durante la guardia en sala de máquinas verificamos el estado de 'Separador de Agua Oleosa (OWS)' antes de iniciar la maniobra.",
+      "en": "During engine room watch we verified 'Oily Water Separator (OWS)' before starting manoeuvring."
+    }
+  },
+  {
+    "id": "g-ums",
+    "en": "UMS (Unmanned Machinery Space)",
+    "es": "Sala de Máquinas Desatendida (UMS)",
+    "abbr": "UMS",
+    "category": "ES",
+    "definition": {
+      "es": "Régimen de operación automatizado que permite operar la sala de máquinas sin guardia presencial continua (p. ej. durante la noche), con alarmas repetidas en puente y camarote del maquinista de guardia.",
+      "en": "Automated mode allowing machinery spaces to run periodically unattended with alarms relayed to the bridge and duty engineer's cabin."
+    },
+    "example": {
+      "es": "Al completar las rondas nocturnas y probar las alarmas, el buque pasó a régimen UMS.",
+      "en": "After completing night rounds and testing alarms, the vessel was switched to UMS mode."
+    }
+  },
+  {
+    "id": "g-hot-work",
+    "en": "Hot work",
+    "es": "Trabajo en caliente",
+    "category": "ES",
+    "definition": {
+      "es": "Cualquier tarea que genere chispas, llamas o calor intenso (soldadura, oxicorte, amolado). Exige permiso escrito (Hot Work Permit), limpieza del área, verificación de gases y guardia contraincendios.",
+      "en": "Any operation producing sparks, flames, or heat (welding, cutting, grinding). Requires a Hot Work Permit, gas-free checks, area clearance, and fire watch."
+    },
+    "example": {
+      "es": "Durante la guardia en sala de máquinas verificamos el estado de 'Trabajo en caliente' antes de iniciar la maniobra.",
+      "en": "During engine room watch we verified 'Hot work' before starting manoeuvring."
+    }
+  },
+  {
+    "id": "g-msds",
+    "en": "MSDS / SDS",
+    "es": "Hoja de Datos de Seguridad de Materiales",
+    "abbr": "MSDS",
+    "category": "ES",
+    "definition": {
+      "es": "Material Safety Data Sheet: ficha técnica obligatoria que acompaña cada producto químico a bordo detallando riesgos, EPP requerido, manejo seguro y primeros auxilios.",
+      "en": "Material Safety Data Sheet detailing hazards, required PPE, safe handling, and first aid for chemicals carried on board."
+    },
+    "example": {
+      "es": "Durante la guardia en sala de máquinas verificamos el estado de 'Hoja de Datos de Seguridad de Materiales' antes de iniciar la maniobra.",
+      "en": "During engine room watch we verified 'MSDS / SDS' before starting manoeuvring."
+    }
+  },
+  {
+    "id": "g-crankshaft-deflection",
+    "en": "Crankshaft deflection",
+    "es": "Deflexión del cigüeñal",
+    "category": "ES",
+    "definition": {
+      "es": "Medición con reloj comparador entre los brazos del cigüeñal al virar el motor para detectar desgaste (weardown) o desalineación de los cojinetes de bancada.",
+      "en": "Dial-gauge measurement between crankwebs while turning the engine to check main bearing wear-down and alignment."
+    },
+    "example": {
+      "es": "Durante la guardia en sala de máquinas verificamos el estado de 'Deflexión del cigüeñal' antes de iniciar la maniobra.",
+      "en": "During engine room watch we verified 'Crankshaft deflection' before starting manoeuvring."
+    }
+  },
+  {
+    "id": "g-slow-turning",
+    "en": "Slow turning (Blowing through)",
+    "es": "Virado lento con aire (Soplado de cilindros)",
+    "category": "ES",
+    "definition": {
+      "es": "Giro lento del motor diésel con aire de arranque y grifos indicadores abiertos antes de arrancar para expulsar agua o combustible acumulado y evitar golpe hidráulico.",
+      "en": "Turning a diesel engine slowly on starting air with indicator cocks open prior to start to clear any water or fuel accumulation and prevent hydraulic lock."
+    },
+    "example": {
+      "es": "Durante la guardia en sala de máquinas verificamos el estado de 'Virado lento con aire (Soplado de cilindros)' antes de iniciar la maniobra.",
+      "en": "During engine room watch we verified 'Slow turning (Blowing through)' before starting manoeuvring."
+    }
+  },
+  {
+    "id": "g-scum-valve",
+    "en": "Scum valve",
+    "es": "Válvula de espumado (Superficie de caldera)",
+    "category": "ES",
+    "definition": {
+      "es": "Válvula instalada en el domo de vapor de una caldera para purgar aceites, espumas e impurezas que flotan en la superficie del agua.",
+      "en": "Valve fitted on a boiler steam drum to remove oil, foam, or scum collecting on the water surface."
+    },
+    "example": {
+      "es": "Durante la guardia en sala de máquinas verificamos el estado de 'Válvula de espumado (Superficie de caldera)' antes de iniciar la maniobra.",
+      "en": "During engine room watch we verified 'Scum valve' before starting manoeuvring."
+    }
+  },
+  {
+    "id": "g-bottom-blow",
+    "en": "Bottom-blow valve",
+    "es": "Válvula de purga de fondo (Caldera)",
+    "category": "ES",
+    "definition": {
+      "es": "Válvula situada en la parte más baja del domo de agua de una caldera para evacuar lodos y sedimentos precipitados.",
+      "en": "Valve at the lowest point of a boiler water drum used to discharge accumulated sludge and sediment."
+    },
+    "example": {
+      "es": "Durante la guardia en sala de máquinas verificamos el estado de 'Válvula de purga de fondo (Caldera)' antes de iniciar la maniobra.",
+      "en": "During engine room watch we verified 'Bottom-blow valve' before starting manoeuvring."
+    }
+  },
+  {
+    "id": "g-feed-check",
+    "en": "Feed-check valve",
+    "es": "Válvula de retención de alimentación",
+    "category": "ES",
+    "definition": {
+      "es": "Válvula antirretorno en la entrada de agua de la caldera que impide que el agua y vapor retrocedan hacia la tubería de alimentación.",
+      "en": "Non-return valve on a boiler feed inlet preventing boiler water from backing out into the feed-water line."
+    },
+    "example": {
+      "es": "Durante la guardia en sala de máquinas verificamos el estado de 'Válvula de retención de alimentación' antes de iniciar la maniobra.",
+      "en": "During engine room watch we verified 'Feed-check valve' before starting manoeuvring."
+    }
+  },
+  {
+    "id": "g-stuffing-box",
+    "en": "Stuffing box / Gland packing",
+    "es": "Prensaestopas / Empaquetadura",
+    "category": "ES",
+    "definition": {
+      "es": "Cámara con anillos de empaquetadura (algodón engrasado en agua de mar, grafito en vapor) que sella el paso de un eje giratorio permitiendo un ligero goteo lubricante.",
+      "en": "Sealing chamber with packing rings around a rotating shaft (greasy cotton for seawater, graphite for steam) allowing slight lubricating drip."
+    },
+    "example": {
+      "es": "Durante la guardia en sala de máquinas verificamos el estado de 'Prensaestopas / Empaquetadura' antes de iniciar la maniobra.",
+      "en": "During engine room watch we verified 'Stuffing box / Gland packing' before starting manoeuvring."
+    }
+  },
+  {
+    "id": "g-swl",
+    "en": "SWL (Safe Working Load)",
+    "es": "Carga Segura de Trabajo (SWL)",
+    "abbr": "SWL",
+    "category": "ES",
+    "definition": {
+      "es": "Carga máxima admisible que una grúa, tecle, eslinga o equipo de izado está certificado para levantar con seguridad y que nunca debe excederse.",
+      "en": "Maximum working load that lifting gear, cranes, or strops are certified to lift safely and must never be exceeded."
+    },
+    "example": {
+      "es": "Durante la guardia en sala de máquinas verificamos el estado de 'Carga Segura de Trabajo (SWL)' antes de iniciar la maniobra.",
+      "en": "During engine room watch we verified 'SWL (Safe Working Load)' before starting manoeuvring."
+    }
+  },
+  {
+    "id": "g-zinc-anodes",
+    "en": "Zinc anodes (Sacrificial anodes)",
+    "es": "Ánodos de zinc (Protección catódica)",
+    "category": "ES",
+    "definition": {
+      "es": "Piezas de zinc instaladas en cajas de mar, casco y enfriadores de agua de mar que se corroen galvánicamente en lugar de proteger las piezas metálicas principales.",
+      "en": "Zinc blocks fitted in seawater coolers, sea chests, and hulls that corrode sacrificially to protect surrounding metal structures."
+    },
+    "example": {
+      "es": "Durante la guardia en sala de máquinas verificamos el estado de 'Ánodos de zinc (Protección catódica)' antes de iniciar la maniobra.",
+      "en": "During engine room watch we verified 'Zinc anodes (Sacrificial anodes)' before starting manoeuvring."
+    }
+  },
+  {
+    "id": "g-solas",
+    "en": "SOLAS Convention",
+    "es": "Convenio SOLAS",
+    "abbr": "SOLAS",
+    "category": "NORMATIVA",
+    "definition": {
+      "es": "Safety of Life at Sea (1974): tratado principal de la OMI que establece normas mínimas de construcción, compartimentado, incendios (Cap. II-2), salvamento (Cap. III), radiocomunicaciones (Cap. IV) y navegación (Cap. V).",
+      "en": "International Convention for the Safety of Life at Sea (1974): core IMO treaty setting minimum standards for ship construction, fire safety, life-saving, radio, and navigation."
+    },
+    "example": {
+      "es": "En la guardia de puente aplicamos el concepto de 'Convenio SOLAS' al evaluar la situación.",
+      "en": "On bridge watch we applied 'SOLAS Convention' when assessing the navigational situation."
+    }
+  },
+  {
+    "id": "g-marpol",
+    "en": "MARPOL 73/78",
+    "es": "Convenio MARPOL 73/78",
+    "abbr": "MARPOL",
+    "category": "NORMATIVA",
+    "definition": {
+      "es": "Convenio internacional para prevenir la contaminación por los buques. Se compone de 6 Anexos: I (Hidrocarburos), II (Nocivas líquidas), III (Bultos), IV (Aguas sucias), V (Basuras) y VI (Emisiones atmosféricas).",
+      "en": "International Convention for the Prevention of Pollution from Ships covering 6 Annexes: I (Oil), II (NLS), III (Packaged), IV (Sewage), V (Garbage), and VI (Air)."
+    },
+    "example": {
+      "es": "En la guardia de puente aplicamos el concepto de 'Convenio MARPOL 73/78' al evaluar la situación.",
+      "en": "On bridge watch we applied 'MARPOL 73/78' when assessing the navigational situation."
+    }
+  },
+  {
+    "id": "g-stcw",
+    "en": "STCW Convention",
+    "es": "Convenio STCW",
+    "abbr": "STCW",
+    "category": "NORMATIVA",
+    "definition": {
+      "es": "Standards of Training, Certification and Watchkeeping for Seafarers: fija las normas internacionales de formación, titulación y guardias para la gente de mar (incluyendo dominio de las SMCP).",
+      "en": "International Convention on Standards of Training, Certification and Watchkeeping for Seafarers, including watchkeeping and SMCP proficiency."
+    },
+    "example": {
+      "es": "En la guardia de puente aplicamos el concepto de 'Convenio STCW' al evaluar la situación.",
+      "en": "On bridge watch we applied 'STCW Convention' when assessing the navigational situation."
+    }
+  },
+  {
+    "id": "g-ism",
+    "en": "ISM Code",
+    "es": "Código IGS (Gestión de la Seguridad)",
+    "abbr": "ISM",
+    "category": "NORMATIVA",
+    "definition": {
+      "es": "International Safety Management Code (SOLAS Cap. IX): norma internacional para la gestión segura de buques y prevención de la contaminación mediante un Sistema de Gestión de la Seguridad (SMS).",
+      "en": "International Safety Management Code (SOLAS Ch. IX) providing an international standard for safe ship management and pollution prevention."
+    },
+    "example": {
+      "es": "En la guardia de puente aplicamos el concepto de 'Código IGS (Gestión de la Seguridad)' al evaluar la situación.",
+      "en": "On bridge watch we applied 'ISM Code' when assessing the navigational situation."
+    }
+  },
+  {
+    "id": "g-isps",
+    "en": "ISPS Code",
+    "es": "Código PBIP (Protección de Buques e Instalaciones Portuarias)",
+    "abbr": "ISPS",
+    "category": "NORMATIVA",
+    "definition": {
+      "es": "International Ship and Port Facility Security Code (SOLAS Cap. XI-2): establece 3 Niveles de Protección (Nivel 1 normal, Nivel 2 reforzado, Nivel 3 excepcional/inminente).",
+      "en": "International Ship and Port Facility Security Code (SOLAS Ch. XI-2) establishing Security Levels 1 (normal), 2 (heightened), and 3 (exceptional)."
+    },
+    "example": {
+      "es": "En la guardia de puente aplicamos el concepto de 'Código PBIP (Protección de Buques e Instalaciones Portuarias)' al evaluar la situación.",
+      "en": "On bridge watch we applied 'ISPS Code' when assessing the navigational situation."
+    }
+  },
+  {
+    "id": "g-imdg",
+    "en": "IMDG Code",
+    "es": "Código IMDG (Mercancías Peligrosas)",
+    "abbr": "IMDG",
+    "category": "NORMATIVA",
+    "definition": {
+      "es": "International Maritime Dangerous Goods Code: regula el embalaje, etiquetado, estiba y segregación de mercancías peligrosas transportadas por mar (Clases 1 a 9).",
+      "en": "International Maritime Dangerous Goods Code governing packaging, labelling, stowage, and segregation of dangerous goods by sea."
+    },
+    "example": {
+      "es": "En la guardia de puente aplicamos el concepto de 'Código IMDG (Mercancías Peligrosas)' al evaluar la situación.",
+      "en": "On bridge watch we applied 'IMDG Code' when assessing the navigational situation."
+    }
+  },
+  {
+    "id": "g-psc",
+    "en": "Port State Control (PSC)",
+    "es": "Control del Estado Rector del Puerto (PSC)",
+    "abbr": "PSC",
+    "category": "NORMATIVA",
+    "definition": {
+      "es": "Inspección de buques extranjeros en puertos nacionales para verificar que cumplen los convenios OMI (SOLAS, MARPOL, STCW, MLC), con potestad de detener buques deficientes.",
+      "en": "Inspection of foreign ships in national ports to verify compliance with IMO conventions, with authority to detain non-compliant ships."
+    },
+    "example": {
+      "es": "En la guardia de puente aplicamos el concepto de 'Control del Estado Rector del Puerto (PSC)' al evaluar la situación.",
+      "en": "On bridge watch we applied 'Port State Control (PSC)' when assessing the navigational situation."
+    }
+  },
+  {
+    "id": "g-cow",
+    "en": "COW (Crude Oil Washing)",
+    "es": "Lavado con Crudo (COW)",
+    "abbr": "COW",
+    "category": "NORMATIVA",
+    "definition": {
+      "es": "Sistema de limpieza de tanques de carga en petroleros que utiliza el propio petróleo crudo a presión durante la descarga (siempre con tanques inertizados).",
+      "en": "System of cleaning cargo tanks on oil tankers using the crude oil cargo itself during discharge under inerted conditions."
+    },
+    "example": {
+      "es": "En la guardia de puente aplicamos el concepto de 'Lavado con Crudo (COW)' al evaluar la situación.",
+      "en": "On bridge watch we applied 'COW (Crude Oil Washing)' when assessing the navigational situation."
+    }
+  },
+  {
+    "id": "g-orb",
+    "en": "Oil Record Book (ORB)",
+    "es": "Libro de Registro de Hidrocarburos",
+    "abbr": "ORB",
+    "category": "NORMATIVA",
+    "definition": {
+      "es": "Registro oficial obligatorio bajo MARPOL Anexo I (Parte I: espacios de máquinas; Parte II: carga/lastre en petroleros) donde se asienta toda operación con hidrocarburos, lodos y sentinas.",
+      "en": "Mandatory MARPOL Annex I logbook (Part I: machinery spaces; Part II: oil tankers cargo/ballast) recording all oil, sludge, and bilge operations."
+    },
+    "example": {
+      "es": "Anotamos en el ORB el bombeo de lodos hacia la instalación receptora en puerto y guardamos el recibo.",
+      "en": "We logged the sludge discharge to shore reception in the ORB and kept the bunker/sludge receipt."
+    }
+  },
+  {
+    "id": "g-npsh",
+    "en": "Net Positive Suction Head",
+    "es": "Altura Neta Positiva de Aspiración",
+    "abbr": "NPSH",
+    "category": "ES",
+    "definition": {
+      "es": "Diferencia entre la presión absoluta a la entrada de la bomba y la presión de vapor del líquido a su temperatura de bombeo; evita la cavitación.",
+      "en": "Difference between absolute pressure at the pump suction eye and liquid vapour pressure at pumping temperature; prevents cavitation."
+    },
+    "tip": {
+      "es": "NPSH disponible debe ser siempre mayor que el NPSH requerido por la bomba.",
+      "en": "NPSHa must always exceed NPSHr to prevent vapour bubbles collapsing on the impeller."
+    },
+    "example": {
+      "es": "En la bomba de condensado revisamos el nivel del hotwell para mantener suficiente NPSH y evitar cavitación.",
+      "en": "On the condensate pump we checked the hotwell level to maintain adequate NPSH and avoid cavitation."
+    }
+  },
+  {
+    "id": "g-egb",
+    "en": "Exhaust Gas Boiler",
+    "es": "Caldera de Gases de Escape / Economizador",
+    "abbr": "EGB",
+    "category": "ES",
+    "definition": {
+      "es": "Intercambiador de calor que genera vapor o agua caliente aprovechando la energía térmica de los gases de escape del motor principal.",
+      "en": "Heat exchanger generating steam or hot water by recovering thermal energy from main engine exhaust gases."
+    },
+    "tip": {
+      "es": "Mantén limpios los tubos mediante soplado de hollín (soot blowing) para evitar altas temperaturas de escape y fuegos por hollín.",
+      "en": "Regular soot blowing prevents fouling, high exhaust back-pressure, and soot fires."
+    },
+    "example": {
+      "es": "A velocidad de crucero el EGB abastece el vapor de calentamiento del tanque de HFO sin encender la caldera auxiliar.",
+      "en": "At cruising speed the EGB supplies HFO tank heating steam without firing the auxiliary boiler."
+    }
+  },
+  {
+    "id": "g-txv",
+    "en": "Thermostatic Expansion Valve",
+    "es": "Válvula de Expansión Termostática",
+    "abbr": "TXV",
+    "category": "ES",
+    "definition": {
+      "es": "Dispositivo de laminación en un ciclo frigorífico que reduce presión y temperatura del refrigerante líquido y regula el caudal según el recalentamiento.",
+      "en": "Throttling device in a refrigeration cycle that drops liquid refrigerant pressure/temperature and meters flow based on evaporator superheat."
+    },
+    "tip": {
+      "es": "Si el bulbo sensor pierde carga o se suelta, puede inundar el evaporador y provocar golpe de líquido en el compresor.",
+      "en": "A loose or failed sensing bulb can cause evaporator flooding and compressor liquid slugging."
+    },
+    "example": {
+      "es": "Ajustamos el recalentamiento de la TXV de la cámara de carnes para mantener -20 °C estables.",
+      "en": "We adjusted the meat room TXV superheat to hold a steady -20 °C."
+    }
+  },
+  {
+    "id": "g-qcv",
+    "en": "Quick Closing Valve",
+    "es": "Válvula de Cierre Rápido",
+    "abbr": "QCV",
+    "category": "FFS",
+    "definition": {
+      "es": "Válvula de corte rápido (normalmente accionada por aire comprimido o resorte/cable) instalada en tanques de combustible y aceite lubricante para aislar el flujo en caso de incendio.",
+      "en": "Fast-acting shut-off valve (typically pneumatic or spring/wire operated) on fuel and lub oil tanks to isolate oil supply during a fire."
+    },
+    "tip": {
+      "es": "Revisa periódicamente la presión del aire de disparo y prueba su cierre desde el puesto remoto fuera de sala de máquinas.",
+      "en": "Periodically check trip air pressure and test operation from the remote station outside the machinery space."
+    },
+    "example": {
+      "es": "Durante el zafarrancho de incendio probamos el disparo remoto de las QCV de los tanques de servicio de HFO.",
+      "en": "During the fire drill we tested remote closing of the HFO service tank QCVs."
+    }
+  },
+  {
+    "id": "g-scavenging",
+    "en": "Scavenging Air",
+    "es": "Aire de Barrido",
+    "category": "ES",
+    "definition": {
+      "es": "Aire a presión suministrado a los cilindros (especialmente en motores de dos tiempos) para expulsar los gases residuales de combustión y renovar la carga de aire fresco.",
+      "en": "Pressurized air supplied to engine cylinders (especially two-stroke engines) to expel residual exhaust gases and charge fresh air."
+    },
+    "tip": {
+      "es": "Vigila la temperatura del receptor de barrido; una subida brusca puede indicar un fuego en el colector de barrido (scavenge fire).",
+      "en": "Monitor scavenge air receiver temperature; a sudden rise can indicate a scavenge space fire."
+    },
+    "example": {
+      "es": "Limpiamos el intercooler para bajar la temperatura del aire de barrido y reducir el consumo específico.",
+      "en": "We cleaned the intercooler to lower scavenging air temperature and improve fuel efficiency."
+    }
+  },
+  {
+    "id": "g-liquid-slugging",
+    "en": "Liquid Slugging",
+    "es": "Golpe de Líquido",
+    "category": "ES",
+    "definition": {
+      "es": "Ingreso de líquido (refrigerante, agua o combustible) al cilindro de un compresor o motor; al ser incompresible, genera picos extremos de presión y daños mecánicos.",
+      "en": "Entry of liquid (refrigerant, water, or fuel) into a compressor or engine cylinder; because liquids are incompressible, severe pressure spikes and mechanical damage occur."
+    },
+    "tip": {
+      "es": "En compresores frigoríficos, asegura siempre vapor recalentado en la aspiración y revisa el separador de líquido.",
+      "en": "On refrigeration compressors, always maintain suction superheat and check the suction trap/accumulator."
+    },
+    "example": {
+      "es": "Si la válvula de expansión abre en exceso, puede llegar refrigerante líquido al compresor y causar liquid slugging.",
+      "en": "If the expansion valve overfeeds, liquid refrigerant can reach the compressor and cause liquid slugging."
+    }
+  },
+  {
+    "id": "g-cpa",
+    "en": "Closest Point of Approach",
+    "es": "Punto de Máxima Aproximación",
+    "abbr": "CPA",
+    "category": "VTS",
+    "definition": {
+      "es": "Menor distancia estimada a la que pasará otro buque u objeto respecto a nuestra embarcación si ambos mantienen su rumbo y velocidad actuales.",
+      "en": "Shortest predicted distance to which another vessel or hazard will pass our ship if both maintain current course and speed."
+    },
+    "tip": {
+      "es": "Evalúa siempre el CPA junto con el TCPA; un CPA pequeño con un TCPA largo da más margen para maniobrar con antelación.",
+      "en": "Always evaluate CPA together with TCPA; a small CPA with a large TCPA gives time for an early, substantial action."
+    },
+    "example": {
+      "es": "El blanco de radar a estribor muestra un CPA de 0.3 millas náuticas y un TCPA de 12 minutos.",
+      "en": "The radar target on starboard has a CPA of 0.3 nautical miles and a TCPA of 12 minutes."
+    }
+  },
+  {
+    "id": "g-tcpa",
+    "en": "Time to Closest Point of Approach",
+    "es": "Tiempo hasta el Punto de Máxima Aproximación",
+    "abbr": "TCPA",
+    "category": "VTS",
+    "definition": {
+      "es": "Tiempo restante (generalmente en minutos) hasta que otro buque u objeto alcance el punto de menor distancia (CPA) respecto a nuestro buque.",
+      "en": "Remaining time (usually in minutes) until another vessel or target reaches its Closest Point of Approach (CPA) to own ship."
+    },
+    "tip": {
+      "es": "Si el TCPA disminuye mientras la demora visual permanece constante, existe riesgo de abordaje según la Regla 7 de COLREGs.",
+      "en": "If TCPA counts down while compass bearing stays steady, risk of collision exists under COLREGs Rule 7."
+    },
+    "example": {
+      "es": "Con un TCPA de 8 minutos en aguas restringidas, informamos al Capitán y cambiamos a gobierno manual.",
+      "en": "With a TCPA of 8 minutes in restricted waters, we called the Master and switched to hand steering."
+    }
+  },
+  {
+    "id": "g-fwa",
+    "en": "Fresh Water Allowance",
+    "es": "Margen de Agua Dulce",
+    "abbr": "FWA",
+    "category": "NORMATIVA",
+    "definition": {
+      "es": "Aumento teórico del calado medio (en milímetros o centímetros) cuando un buque pasa de agua salada (densidad 1.025 t/m³) a agua dulce (1.000 t/m³) con el mismo desplazamiento.",
+      "en": "Theoretical increase in mean draft (in mm or cm) when a vessel moves from salt water (1.025 t/m³) to fresh water (1.000 t/m³) at constant displacement."
+    },
+    "tip": {
+      "es": "En agua salobre de densidad intermedia usa DWA (Dock Water Allowance) para calcular cuánto calado ganarás o perderás.",
+      "en": "In dock water of intermediate density, calculate DWA to find actual draft change before sailing."
+    },
+    "example": {
+      "es": "Con un FWA de 180 mm, al entrar al río de agua dulce el calado medio aumentará 18 cm con el mismo peso.",
+      "en": "With an FWA of 180 mm, entering fresh river water increases mean draft by 18 cm at constant weight."
+    }
+  },
+  {
+    "id": "g-squat",
+    "en": "Squat",
+    "es": "Asentamiento Dinámico / Squat",
+    "category": "NORMATIVA",
+    "definition": {
+      "es": "Aumento del calado y cambio de asiento (trim) que experimenta un buque en movimiento en aguas someras debido a la aceleración del flujo bajo el casco y la caída de presión.",
+      "en": "Increase in draft and trim change experienced by a underway vessel in shallow water due to accelerated flow under the hull and pressure drop."
+    },
+    "tip": {
+      "es": "El squat varía aproximadamente con el cuadrado de la velocidad: reducir velocidad es la forma más efectiva de disminuirlo.",
+      "en": "Squat increases roughly with the square of speed; reducing speed is the fastest way to cut squat."
+    },
+    "example": {
+      "es": "En el canal de acceso reducimos velocidad a 8 nudos para limitar el squat y mantener buen UKC.",
+      "en": "In the approach channel we reduced speed to 8 knots to limit squat and preserve safe UKC."
+    }
+  },
+  {
+    "id": "g-belay",
+    "en": "Belay / Make fast",
+    "es": "Hacer firme / Amarrar a una bita",
+    "category": "SMCP",
+    "definition": {
+      "es": "Asegurar un cabo o estacha alrededor de una bita o cornamusa mediante vueltas en ocho y vuelta redonda para que no se corra bajo tensión.",
+      "en": "Secure a line or hawser around a bollard or cleat with figure-eight turns and locking turn so it does not slip under load."
+    },
+    "tip": {
+      "es": "En maniobras de amarre, mantente siempre fuera del seno (bight) y de la línea de tiro de las estachas.",
+      "en": "During mooring operations, always stay clear of the bight and snap-back zone of tensioned lines."
+    },
+    "example": {
+      "es": "Una vez templado el largo de proa, el contramaestre ordenó hacer firme en la bita.",
+      "en": "Once the forward headline was heaved tight, the bosun ordered to make fast on the bitts."
+    }
+  }
+]
